@@ -169,13 +169,34 @@ Some other CWEs are far more semanthic to be implemented through a general algor
 
 # 7. Components Present in the Package
 
+For extension installation, metamodel, quality model exporting:
+(extension folder)\installscripts\common\ADG\ADG_ConfigData_ALL.xml
+(extension folder)\installscripts\common\ADG\CUST_METRIC_TREE_CWEFDA.pck
+(extension folder)\installscripts\common\DIAG\DIAG_CWE4FDA.pck
+(extension folder)\installscripts\common\assessment_model_tables.xml
+(extension folder)\installscripts\common\CentralModel.xml
+(extension folder)\installscripts\common\ExportModel_ALL.bat
+(extension folder)\installscripts\common\RenameScope.ps1
+(extension folder)\installscripts\CastStorageService\DIAG\DiagInstallerCWE4FDA.SQL
+(extension folder)\configuration\Languages\CWEforFDA\CWEforFDA_CustomMetrics_MetaModel.xml
 
-Number of files present in the technical package: 
+SDK extensions:
+(extension folder)\application_1_4_8\application_1_4_8.py
+(extension folder)\cast_upgrade_1_5_6.py
+(extension folder)\lib_cast_upgrade_1_5_6.zip
 
-Development language and technology used to build the Field Extension:
+Extension Python components
+(extension folder)\application_extension.py   Main class
+(extension folder)\local_library.py           Utilities
+(extension folder)\scan_MGE.py                CWE parsers, group 1
+(extension folder)\scan_PMB.py                CWE parsers, group 2
+(extension folder)\scan_SCS.py                CWE parsers, group 3
 
-Please indicate here the development language, SDKs, APIs used to build the Extension
-In particular, in case of UA/UI, in case of presence of a pre-processor, please indicate the components of pre-processor: source code (mandatory) and binary (both are mandatory), how to build
+Number of files present in the technical package: 23
+
+Development language and technology used to build the Field Extension: PostgreSQL SQL and Python.
+SDK API: 1.5.6
+
 # 8. Version of Documentation Used
 
 Version 2.1 of "Extension - Template description page" is used for this document.
