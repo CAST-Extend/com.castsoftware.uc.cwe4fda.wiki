@@ -8,7 +8,7 @@ The Extension is a Universal Analyzer, and it is intended to extend the technolo
 - C/C++
 - .NET C#
 
-The Extension adds extra quality rules, Thechnical criteria and business criteria.
+The Extension adds extra quality rules, Technical Criteria and Business Criteria.
 
 ## 1.1 Version
 
@@ -21,7 +21,7 @@ The table below indicates the current version of the Extension and history of ve
 
 The Extension is covering the following use cases:
 
-UA / UI, extension of quality rules
+Extension of quality rules
 - Technology: C/C++ and C#
 - Quality: 22 new CWE/OMG compliant quality rules, 2 TC and 1 BC
 # 2. Compatibility
@@ -56,7 +56,7 @@ The following table gives the complete list of technical prerequisites to be met
 
 Extension can be downloaded from CAST Extend as extension package, and installed using ServerManager.
 Nevertheless, the whole package folder can be manually copied into ProgramData\CAST\CAST\Extensions, if package downloader cannot be executed.
-It is possible to extend/modify the assessment model extension wich is included in the package, by running the script 
+It is possible to extend/modify the assessment model extension which is included in the package, by running the script 
 (extension folder)\installscripts\common\ExportModel_ALL.bat
 which requires the name of the central DB as parameter.
 
@@ -72,7 +72,7 @@ The extension act as at application level, so it is executed at the end of the a
 
 ## 4.3 Extension of Technology Coverage, with UA/U
 
-No extra artifact are generated in KB. The extension attach new properties to C/C++ and C# artifact, which are used do compute the new metrics.
+No extra artifacts are generated in KB. The extension attach new properties to C/C++ and C# artifact, which are used to compute the new metrics.
 
 ## 4.4 Documentation History
 
