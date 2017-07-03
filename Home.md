@@ -33,6 +33,7 @@ The following table gives the list of CAST AIP configurations where the Extensio
 - CAST AIP Release: 8.1.0
 - Has previously worked: 8.0.1
 - In Version of Extension: 1.0.0
+- SDK API 1.5.6
 ## 2.2 Other Technology Compatibility
 
 The Extension has been implemented in the following context:
@@ -156,22 +157,20 @@ The following quality rules of standard AIP 8.1.0 assessment model clearly cover
 
 ## 6.1 Limitations
 
-Please list below all the limitations of the Extension. The information should be as objective as possible. The smaller the extension, the better the documentation should be to indicate all limitations.
+Some CWE have been implemented making assumptions, or limiting their scope to most common patterns (which have been taken from official CWE examples). 
+For instance CWE-252 ("Unchecked Return Parameter Value of named Callable and Method Control Element with Read, Write, and Manage Access to Platform Resource"), which drives to verify each return value of methods before proceeding, has been implemented simply finding all function calls which are not assigned to vars: in all these cases, it is more likely to have a violation of the rule.
 
-Lamda expressions are not linked with xyz artifact right now
-The limitation impacts the implementations where framework is used for abc functionality
-if no limitations are listed, it means that limitations are not documented
+Some other CWEs are far more semanthic to be implemented through a general algorithm, CWE-766 for instance, so they have been excluded from the extension.
+
 ## 6.2 Possible Evolution
 
-Please list below the next features expected in the next version of the Extension.
+- Compatibility with SDK API 1.5.8 (when available)
+- Limited functionalities for CWE-766 (set of critical variables defined in a table)
 
 # 7. Components Present in the Package
 
-The following list indicates all the elements/components of the technical package.
 
-Please indicate here (in a list) the list of components present in the technical package
-Please indicate here (in a list) the list of directories present in the technical package
-Number of files present in the technical package: please indicate here the total number of files present in the technical package.
+Number of files present in the technical package: 
 
 Development language and technology used to build the Field Extension:
 
