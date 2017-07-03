@@ -83,8 +83,6 @@ The historical documentation of the Extension is placed in the technical package
 
 # 5. What Results Can be Expected
 
-Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten, the list of Quality rules that can be added.
-
 ## 5.1 Outputs
 
 Extension produces more violations, related to the new implemented CWE rules. Futhermore, it implements two more technical criteria:
