@@ -14,7 +14,7 @@ The Extension adds extra quality rules, Technical Criteria and Business Criteria
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.0
+- Version: 1.0.3
 - Date: 6/6/2017
 - Key Notes: First release
 ## 1.2 Use Cases
@@ -33,7 +33,7 @@ The following table gives the list of CAST AIP configurations where the Extensio
 - CAST AIP Release: 8.1.0
 - Has previously worked: 8.0.1
 - In Version of Extension: 1.0.0
-- SDK API 1.5.6
+- SDK API 1.5.11
 ## 2.2 Other Technology Compatibility
 
 The Extension has been implemented in the following context:
@@ -162,7 +162,6 @@ Some other CWEs are far more semanthic to be implemented through a general algor
 
 ## 6.2 Possible Evolution
 
-- Compatibility with SDK API 1.5.8 (when available)
 - Limited functionalities for CWE-766 (set of critical variables defined in a table)
 
 # 7. Components Present in the Package
@@ -180,8 +179,8 @@ For extension installation, metamodel, quality model exporting:
 
 SDK extensions:
 (extension folder)\application_1_4_8\application_1_4_8.py
-(extension folder)\cast_upgrade_1_5_6.py
-(extension folder)\lib_cast_upgrade_1_5_6.zip
+(extension folder)\cast_upgrade_1_5_11.py
+(extension folder)\lib_cast_upgrade_1_5_11.zip
 
 Extension Python components
 (extension folder)\application_extension.py   Main class
@@ -193,7 +192,7 @@ Extension Python components
 Number of files present in the technical package: 23
 
 Development language and technology used to build the Field Extension: PostgreSQL SQL and Python.
-SDK API: 1.5.6
+SDK API: 1.5.11
 
 # 8. Version of Documentation Used
 
