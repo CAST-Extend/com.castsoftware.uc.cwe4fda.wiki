@@ -87,7 +87,7 @@ The historical documentation of the Extension is placed in the technical package
 
 Extension produces more violations, related to the new implemented CWE rules. Futhermore, it implements two more technical criteria:
 - Secure Coding - CWE FDA Rules (ID 2004010): this encompasses all CWE/OMG rules which are useful for checking FDA compliance. Weight have been defined using the MITRE CWE Top 25 list as reference (http://cwe.mitre.org/top25); rules out of the rank have been weighted with 1.
-- Secure Coding - Standard CWE Compliance (ID 2004020): this includes all rules in standard AIP 8.1.0 Assessment Model that directly match some CWE, and that are useful for FDA compliance. Weight have been assigned all to 1.
+- Secure Coding - Standard CWE Compliance (ID 2004020): this includes all rules in standard AIP 8.1.0 Assessment Model that directly match some CWE, and that are useful for FDA compliance. Weight have been defined using the MITRE CWE Top 25 list as reference, as above. Rules out of the rank have been weighted with 1.
 
 The two TC have been grouped into one new Business Criteria:
 - CWE FDA Readiness (ID 2004100)
