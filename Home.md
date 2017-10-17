@@ -56,9 +56,6 @@ The following table gives the complete list of technical prerequisites to be met
 
 Extension can be downloaded from CAST Extend as extension package, and installed using ServerManager.
 Nevertheless, the whole package folder can be manually copied into ProgramData\CAST\CAST\Extensions, if package downloader cannot be executed.
-It is possible to extend/modify the assessment model extension which is included in the package, by running the script 
-(extension folder)\installscripts\common\ExportModel_ALL.bat
-which requires the name of the central DB as parameter.
 
 # 4. How to Use
 
@@ -92,7 +89,10 @@ Extension produces more violations, related to the new implemented CWE rules. Fu
 The two TC have been grouped into one new Business Criteria:
 - CWE FDA Readiness (ID 2004100)
 
-Al this KPI are available in AAD, but no extra tiles are added by the extension.
+All these KPIs are available to be displayed on AAD. JSON code to add tiles (for BC and the two TC, both snapshot value and evolution tiles) are available in the following files (located in AAD folder of extension):
+ - app_toadd.json : to add "CWE Overview" and "CWE Evolution" sections in app.json
+ - cmp_toadd.json : to add "CWE Overview" and "CWE Evolution" sections in cmp.json
+ - app-navigation.json : modified to display "CWE FDA Readiness" in navigation list.
 
 ## 5.2 Objects
 
