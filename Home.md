@@ -189,6 +189,11 @@ Extension Python components
 (extension folder)\scan_PMB.py                CWE parsers, group 2
 (extension folder)\scan_SCS.py                CWE parsers, group 3
 
+For AAD customization:
+(extension folder)\app_toadd.json
+(extension folder)\cmp_toadd.json
+(extension folder)\app-navigation.json
+
 Number of files present in the technical package: 23
 
 Development language and technology used to build the Field Extension: PostgreSQL SQL and Python.
