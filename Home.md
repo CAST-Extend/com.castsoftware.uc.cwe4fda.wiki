@@ -194,7 +194,7 @@ For AAD customization:
 (extension folder)\cmp_toadd.json
 (extension folder)\app-navigation.json
 
-Number of files present in the technical package: 23
+Number of files present in the technical package: 26
 
 Development language and technology used to build the Field Extension: PostgreSQL SQL and Python.
 SDK API: 1.5.11
