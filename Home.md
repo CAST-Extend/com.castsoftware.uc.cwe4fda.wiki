@@ -14,9 +14,9 @@ The Extension adds extra quality rules, Technical Criteria and Business Criteria
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.3
-- Date: 6/6/2017
-- Key Notes: First release
+- Version: 1.0.4
+- Date: 4/4/2018
+- Key Notes: Corrected metamodel for 8.3.x compatibility
 ## 1.2 Use Cases
 
 The Extension is covering the following use cases:
