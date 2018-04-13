@@ -1,5 +1,5 @@
 # DISCLAIMER
-The extension is delivered as-is and The extension is published under GNU LGPL v3 open source license.
+The extension is delivered as-is and the extension is published under GNU LGPL v3 open source license.
 
 # 1. Description
 
