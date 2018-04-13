@@ -1,8 +1,11 @@
+# DISCLAIMER
+The extension is delivered as-is and The extension is published under GNU LGPL v3 open source license.
+
 # 1. Description
 
 The Extension should be used in the following situations: 
 - when it is necessary to extend the structural quality analisys, in order to check the compliance of more CWE and OMG rules, which are not included in standard assessment model.
-- when it is necessary to check the compliance to US FDA regulation (https://www.fda.gov/RegulatoryInformation/Guidances/ucm085281.htm). This is especially needed for embedded software for medical devices.
+- when it is necessary to check the compliance to US FDA regulation (https://www.fda.gov/RegulatoryInformation/Guidances/default.htm). This is especially needed for embedded software for medical devices.
 
 The Extension is a Universal Analyzer, and it is intended to extend the technology coverage of CAST AIP for the following technology:
 - C/C++
