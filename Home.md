@@ -17,9 +17,9 @@ The Extension adds extra quality rules, Technical Criteria and Business Criteria
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.4
-- Date: 4/4/2018
-- Key Notes: Corrected metamodel for 8.3.x compatibility
+- Version: 1.0.5
+- Date: 6/5/2020
+- Key Notes: Quality model modified (weights, critical violations, descriptions)
 ## 1.2 Use Cases
 
 The Extension is covering the following use cases:
@@ -162,6 +162,10 @@ Some CWE have been implemented making assumptions, or limiting their scope to mo
 For instance CWE-252 ("Unchecked Return Parameter Value of named Callable and Method Control Element with Read, Write, and Manage Access to Platform Resource"), which drives to verify each return value of methods before proceeding, has been implemented simply finding all function calls which are not assigned to vars: in all these cases, it is more likely to have a violation of the rule.
 
 Some other CWEs are far more semanthic to be implemented through a general algorithm, CWE-766 for instance, so they have been excluded from the extension.
+
+### 6.1.1 Integration with AIP Console
+
+Onboarding apps neither using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now AIP Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet.
 
 ## 6.2 Possible Evolution
 
