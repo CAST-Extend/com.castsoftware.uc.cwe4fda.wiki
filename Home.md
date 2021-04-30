@@ -17,9 +17,9 @@ The Extension adds extra quality rules, Technical Criteria and Business Criteria
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.6
-- Date: 28/4/2021
-- Key Notes: Installation script corrected.
+- Version: 1.0.7
+- Date: 29/4/2021
+- Key Notes: Installation script corrected, license aligned to new standard.
 ## 1.2 Use Cases
 
 The Extension is covering the following use cases:
